@@ -9,10 +9,10 @@ const Navbar = () => {
       </div>
       <div className="NameBar">
 
-        <a href="/">Home</a>|
-        <a href="/About">About</a>|
+        <a href="/">Home</a>
+        <a href="/About">About</a>
         <a href="/">Work</a>
-        <a href="/Contact">Contact</a>|
+        <a href="/Contact">Contact</a>
         <a href="/">Resume</a>
       </div>
       <div>
