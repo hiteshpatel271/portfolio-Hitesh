@@ -3,18 +3,24 @@ import './Hero.css'
 
 const Hero = () => {
   return (
-    <div>
-        <h1>👋 Hi, I’m Hitesh patidar</h1>
-  <h2>Frontend-Focused Full Stack Developer</h2>
-  <p>
-    I'm a passionate full-stack developer based in India, specializing in building for the web with a strong focus on the frontend.
-    I primarily work within the JavaScript ecosystem — crafting seamless user experiences with modern tools and frameworks.
-  </p>
-  <p>
-    I love turning ideas into scalable, performant web applications, and I’m constantly learning and exploring new technologies
-    to grow as a developer every day.
-  </p>
+<section class="hero">
+    <div class="hero-text">
+      <h2>Hello I'm</h2>
+      <h1>HITESH PATIDAR</h1>
+      <h3>Frontend focused Full Stack Developer</h3>
+      <p>
+        I am full-stack developer based in India, crafting things for the internet
+        using the technologies I know and learning new stuff every day. I mostly
+        work with JavaScript ecosystem and tools.
+      </p>
+      <div class="btn-group">
+        <button class="btn-first">CodeVarsha</button>
+        <button class="btn-secont">Project</button>
+      </div>
     </div>
+
+
+  </section>
   )
 }
 
