@@ -18,13 +18,16 @@ body {
 }
 
 .heading1 {
-    text-align: center;
+    /* text-align: center; */
     font-weight: 500;
 }
 h3 {
     font-size: 1.5rem;
     margin-bottom: 15px;
     text-decoration: underline;
-    text-align: right;
+    /* text-align: left; */
     margin-top: 30px;
+}
+.education {
+    text-align: start;
 }

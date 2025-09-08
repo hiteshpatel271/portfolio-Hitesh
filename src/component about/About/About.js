@@ -17,7 +17,7 @@ const About = () => {
         participating in hackathons, and engaging in collaborative projects that
         challenge me to think innovatively.
       </div>
-      <div>
+      <div className="education">
         <h3 className="heading1">Education</h3>
         <div>
           Bachelor of Engineering in Computer engineering <br />
