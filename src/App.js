@@ -16,7 +16,7 @@ function App() {
         <Route path='/' element={<Hero />} />
         <Route path='/About' element={<About />} />
         <Route path='/Contact' element={<Contact />}/>
-        <Route path='/Work' element={<Work />}/> 
+        <Route path='/Work' element={<Work />}/>
       </Routes>
     </BrowserRouter>
   );

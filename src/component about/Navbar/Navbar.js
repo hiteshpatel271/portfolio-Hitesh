@@ -5,7 +5,7 @@ const Navbar = () => {
   return (
     <div className='main'>
       <div>
-        <h2>Hitesh patidar</h2>
+        <h2>HITESH PATIDAR</h2>
       </div>
       <div className="NameBar">
 
