@@ -17,7 +17,10 @@ const Hero = () => {
         <div className="btn-group">
           <button className="btn-first">CodeVarsha</button>
           <button className="btn-secont">Project</button>
+          <br />
+          <br />
         </div>
+        <br /><br />
       </div>
       <div>
         <img src={hiteshphoto1} alt="photo" />
