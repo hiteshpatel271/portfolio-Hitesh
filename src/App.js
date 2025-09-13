@@ -1,12 +1,13 @@
 import logo from './logo.svg';
 import './App.css';
-import Hero from './component about/Hero/Hero';
-import Navbar from './component about/Navbar/Navbar';
-import About from './component about/About/About';
+import Hero from './component/Hero/Hero';
+import Navbar from './component/Navbar/Navbar';
+import About from './component/About/About';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Contact from './component about/Contact/Contact';
-import Work from './component about/Work/Work';
-import Footer from './component about/Footer/Footer';
+import Contact from './component/Contact/Contact';
+import Work from './component/Work/Work';
+import Footer from './component/Footer/Footer';
+// import User from '../../my-app/src/component/User/User';
 
 
 function App() {
@@ -18,6 +19,8 @@ function App() {
         <Route path='/About' element={<About />} />
         <Route path='/Contact' element={<Contact />}/>
         <Route path='/Work' element={<Work />}/>
+        {/* <Route path='/' element={<User />}/> */}
+        
       </Routes>
       <Footer/>
     </BrowserRouter>

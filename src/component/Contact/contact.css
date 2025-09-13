@@ -1,0 +1,17 @@
+.contact {
+    display: flex;
+    align-items: center;
+    margin: 100px;
+    justify-content: space-between;
+    flex-direction: row;
+}
+.contact-1 {
+    max-width:  50%;
+    font-style: italic;
+    padding: 50px;
+}
+.contact-form {
+    border: 2px;
+    border-color: aliceblue;
+
+}
