@@ -1,22 +1,17 @@
-import React from 'react'
-import './Footer.css';
+import React from 'react';
 
 const Footer = () => {
   return (
-    <div>
-    <div className="footer">
-        <p className="footer-name">Hitesh patidar</p>
-        <div class="contact-icons">
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqvIH0qQEwp_XV51RMqRW30rtrLvU0EI9wTg&s" alt="phone" />
-                <img src="https://cdn-icons-png.flaticon.com/512/1384/1384031.png" alt="instagram" />
-                <img src="https://cdn-icons-png.flaticon.com/512/666/666162.png" alt="email" />
-                <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="github" />
-                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6KyW5WYCdoJ32KzNbJH6NMm43byKYpZuo7g&s" alt="linkedin" />
-            </div>
-        
-    </div>
-    </div>
-    )
-}
+    <footer>
+      <div className="footer-logo">HP<span>.</span></div>
+      <div className="footer-text">© 2025 Hitesh Patidar · Built with passion from India</div>
+      <div className="footer-socials">
+        <a href="https://github.com/hiteshpatel271" className="social-link" target="_blank" rel="noopener noreferrer">GH</a>
+        <a href="#/" className="social-link">LI</a>
+        <a href="#/" className="social-link">TW</a>
+      </div>
+    </footer>
+  );
+};
 
-export default Footer
+export default Footer;
