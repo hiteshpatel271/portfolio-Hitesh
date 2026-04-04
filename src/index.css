@@ -451,6 +451,7 @@ section {
 .project-desc { font-size: 0.8rem; color: var(--muted); line-height: 1.7; margin-bottom: 1rem; }
 .project-tech { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .tech-badge {
+  display: inline-flex; align-items: center; gap: 0.3rem;
   padding: 0.2rem 0.6rem;
   background: rgba(124,106,247,0.1);
   border: 1px solid rgba(124,106,247,0.2);
